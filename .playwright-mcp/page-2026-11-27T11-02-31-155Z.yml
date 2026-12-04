@@ -1,0 +1,382 @@
+- generic [active] [ref=f9e1]:
+  - banner [ref=f9e2]:
+    - generic [ref=f9e3]:
+      - link "Logo Kota Tangerang Selatan — Lengkong Wetan Lengkong Wetan Kec. Serpong · Tangerang Selatan" [ref=f9e4] [cursor=pointer]:
+        - /url: index.html
+        - img "Logo Kota Tangerang Selatan — Lengkong Wetan" [ref=f9e5]
+        - generic [ref=f9e6]:
+          - generic [ref=f9e7]: Lengkong Wetan
+          - generic [ref=f9e8]: Kec. Serpong · Tangerang Selatan
+      - navigation "Navigasi Utama" [ref=f9e9]:
+        - link "Beranda" [ref=f9e10] [cursor=pointer]:
+          - /url: index.html
+        - link "Profil & Struktur" [ref=f9e11] [cursor=pointer]:
+          - /url: profil-struktur.html
+        - link "Keunggulan & Potensi" [ref=f9e12] [cursor=pointer]:
+          - /url: keunggulan-potensi.html
+        - link "Program & Inovasi" [ref=f9e13] [cursor=pointer]:
+          - /url: program-inovasi.html
+        - link "Transparansi Dana" [ref=f9e14] [cursor=pointer]:
+          - /url: transparansi-dana.html
+      - generic [ref=f9e15]:
+        - link "assignment Surat Online" [ref=f9e16] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f9e17]: assignment
+          - generic [ref=f9e18]: Surat Online
+        - img "Profile" [ref=f9e20]
+  - main [ref=f9e21]:
+    - generic [ref=f9e23]:
+      - generic [ref=f9e25]:
+        - generic [ref=f9e26]:
+          - generic [ref=f9e27]: Kondisi Geografis & Lapak Warga Lengkong Wetan
+          - heading "Potensi Alam, Pertanian & Lapak Usaha Warga." [level=1] [ref=f9e30]
+          - paragraph [ref=f9e31]: Terletak strategis di Kecamatan Serpong, Kota Tangerang Selatan, Provinsi Banten yang terhubung dengan kawasan BSD City dan koridor ekonomi Jabodetabek.
+        - generic [ref=f9e32]:
+          - generic [ref=f9e33]: eco
+          - generic [ref=f9e35]:
+            - generic [ref=f9e36]: Luas Wilayah Desa
+            - generic [ref=f9e37]:
+              - generic [ref=f9e38]: "342"
+              - generic [ref=f9e39]: Ha · 3,42 km²
+      - generic [ref=f9e41]:
+        - generic [ref=f9e42]:
+          - generic [ref=f9e43]: Luas Wilayah
+          - generic [ref=f9e44]: 342 Ha
+          - generic [ref=f9e45]:
+            - generic [ref=f9e46]: verified
+            - text: Setara 3,42 km²
+        - generic [ref=f9e47]:
+          - generic [ref=f9e48]: Ketinggian Wilayah
+          - generic [ref=f9e49]: 165 mdpl
+          - generic [ref=f9e50]:
+            - generic [ref=f9e51]: landscape
+            - text: Dataran Pertanian Subur
+        - generic [ref=f9e52]:
+          - generic [ref=f9e53]: Curah Hujan Tahunan
+          - generic [ref=f9e54]: 2.600 mm
+          - generic [ref=f9e55]:
+            - generic [ref=f9e56]: water_drop
+            - text: Kisaran 2.200–3.000 mm/thn
+        - generic [ref=f9e57]:
+          - generic [ref=f9e58]: Suhu Rata-Rata
+          - generic [ref=f9e59]: 32 °C
+          - generic [ref=f9e60]:
+            - generic [ref=f9e61]: wb_sunny
+            - text: Iklim Tropis Hortikultura
+      - generic [ref=f9e62]:
+        - generic [ref=f9e63]:
+          - generic [ref=f9e64]:
+            - text: Potensi & Lapak Warga Lengkong Wetan
+            - heading "Eksplorasi Sektor & Lapak Usaha Warga" [level=2] [ref=f9e65]
+          - generic [ref=f9e66]:
+            - button "Semua Sektor" [ref=f9e67] [cursor=pointer]
+            - button "Pertanian & Air" [ref=f9e68] [cursor=pointer]
+            - button "Alam & Strategis" [ref=f9e69] [cursor=pointer]
+            - button "Lapak & Jasa Warga" [ref=f9e70] [cursor=pointer]
+        - generic [ref=f9e71]:
+          - generic [ref=f9e72]:
+            - generic [ref=f9e73]:
+              - img "Pertanian Sawah dan Hortikultura Desa Lengkong Wetan" [ref=f9e74]
+              - generic [ref=f9e75]:
+                - generic [ref=f9e76]: potted_plant
+                - text: Pertanian Desa
+              - generic [ref=f9e77]: 165 mdpl
+            - generic [ref=f9e78]:
+              - generic [ref=f9e79]:
+                - generic [ref=f9e80]:
+                  - generic [ref=f9e81]: Lengkong Wetan · Serpong
+                  - generic [ref=f9e82]:
+                    - generic [ref=f9e83]: star
+                    - text: Potensi Utama
+                - heading "Pertanian Sawah & Hortikultura" [level=3] [ref=f9e84]
+                - paragraph [ref=f9e85]: Didukung ketinggian 165 mdpl dan curah hujan 2.200–3.000 mm/tahun, menjadikan pertanian sawah dan perkebunan mata pencaharian unggulan masyarakat.
+                - generic [ref=f9e86]:
+                  - generic [ref=f9e87]:
+                    - generic [ref=f9e88]: Luas Kawasan
+                    - text: 342 Hektar
+                  - generic [ref=f9e89]:
+                    - generic [ref=f9e90]: Iklim Tropis
+                    - text: Rata-rata 32°C
+              - link "Lihat Sebaran Wilayah arrow_forward" [ref=f9e92] [cursor=pointer]:
+                - /url: "#zona-wilayah"
+                - generic [ref=f9e93]: Lihat Sebaran Wilayah
+                - generic [ref=f9e94]: arrow_forward
+          - generic [ref=f9e95]:
+            - generic [ref=f9e96]:
+              - img "Pengelolaan Sumber Daya Air Bersih Lengkong Wetan" [ref=f9e97]
+              - generic [ref=f9e98]:
+                - generic [ref=f9e99]: water_drop
+                - text: Sumber Air Bersih
+              - generic [ref=f9e100]: Blok Satu & Dua
+            - generic [ref=f9e101]:
+              - generic [ref=f9e102]:
+                - generic [ref=f9e103]:
+                  - generic [ref=f9e104]: Pipanisasi Air Bersih
+                  - generic [ref=f9e105]:
+                    - generic [ref=f9e106]: verified
+                    - text: Aktif
+                - heading "Pengelolaan Sumber Air & Perikanan" [level=3] [ref=f9e107]
+                - paragraph [ref=f9e108]: Pembangunan jaringan pipanisasi air bersih Blok Satu dan Blok Dua serta pemantauan aktif perairan dan budidaya perikanan masyarakat.
+                - generic [ref=f9e109]:
+                  - generic [ref=f9e110]:
+                    - generic [ref=f9e111]: Wilayah Jaringan
+                    - text: Blok 1 & Blok 2
+                  - generic [ref=f9e112]:
+                    - generic [ref=f9e113]: Kebutuhan
+                    - text: Sawah & Warga
+              - link "Lihat Progres Program arrow_forward" [ref=f9e115] [cursor=pointer]:
+                - /url: program-inovasi.html
+                - generic [ref=f9e116]: Lihat Progres Program
+                - generic [ref=f9e117]: arrow_forward
+          - generic [ref=f9e118]:
+            - generic [ref=f9e119]:
+              - img "Green Action Lereng Gunung Pola Lengkong Wetan" [ref=f9e120]
+              - generic [ref=f9e121]:
+                - generic [ref=f9e122]: forest
+                - text: Konservasi Alam
+              - generic [ref=f9e123]: Green Action
+            - generic [ref=f9e124]:
+              - generic [ref=f9e125]:
+                - generic [ref=f9e126]:
+                  - generic [ref=f9e127]: Lereng Gunung Pola
+                  - generic [ref=f9e128]:
+                    - generic [ref=f9e129]: eco
+                    - text: Lestari
+                - heading "Bentang Alam & Lereng Gunung Pola" [level=3] [ref=f9e130]
+                - paragraph [ref=f9e131]: Lingkungan pedesaan yang asri di kawasan lereng pegunungan, diperkuat dengan gerakan Green Action penanaman 1.000 pohon demi masa depan lingkungan.
+                - generic [ref=f9e132]:
+                  - generic [ref=f9e133]:
+                    - generic [ref=f9e134]: Penanaman
+                    - text: 1.000 Pohon
+                  - generic [ref=f9e135]:
+                    - generic [ref=f9e136]: Sanitasi
+                    - text: 155 Tempat Sampah
+              - link "Kegiatan Lingkungan arrow_forward" [ref=f9e138] [cursor=pointer]:
+                - /url: program-inovasi.html
+                - generic [ref=f9e139]: Kegiatan Lingkungan
+                - generic [ref=f9e140]: arrow_forward
+          - generic [ref=f9e141]:
+            - generic [ref=f9e142]:
+              - img "Koridor Strategis Serpong Tangerang Selatan" [ref=f9e143]
+              - generic [ref=f9e144]:
+                - generic [ref=f9e145]: explore
+                - text: Wilayah Strategis
+              - generic [ref=f9e146]: Koridor Serpong
+            - generic [ref=f9e147]:
+              - generic [ref=f9e148]:
+                - generic [ref=f9e149]:
+                  - generic [ref=f9e150]: Akses Antarwilayah
+                  - generic [ref=f9e151]:
+                    - generic [ref=f9e152]: location_on
+                    - text: Strategis
+                - heading "Koridor Serpong – Tangerang Selatan" [level=3] [ref=f9e153]
+                - paragraph [ref=f9e154]: Berada di jantung Kecamatan Serpong dan berbatasan dengan Serpong Utara sehingga membuka peluang perdagangan, jasa, dan kolaborasi ekonomi di kawasan BSD City serta Tangerang Selatan.
+                - generic [ref=f9e155]:
+                  - generic [ref=f9e156]:
+                    - generic [ref=f9e157]: Utara & Timur
+                    - text: Serpong Utara
+                  - generic [ref=f9e158]:
+                    - generic [ref=f9e159]: Selatan
+                    - text: Ciater & Rawa Buntu
+              - link "Cek Batas Wilayah arrow_forward" [ref=f9e161] [cursor=pointer]:
+                - /url: "#zona-wilayah"
+                - generic [ref=f9e162]: Cek Batas Wilayah
+                - generic [ref=f9e163]: arrow_forward
+          - generic [ref=f9e164]:
+            - generic [ref=f9e165]:
+              - img "Cobek Lengkong Asli Desa Lengkong Wetan" [ref=f9e166]
+              - generic [ref=f9e167]:
+                - generic [ref=f9e168]: storefront
+                - text: Alat Rumah Tangga
+              - generic [ref=f9e169]: Lapak Warga
+            - generic [ref=f9e170]:
+              - generic [ref=f9e171]:
+                - generic [ref=f9e172]:
+                  - generic [ref=f9e173]: Desa Lengkong Wetan
+                  - generic [ref=f9e174]:
+                    - generic [ref=f9e175]: star
+                    - text: Produk Khas
+                - heading "Cobek Lengkong & Kerajinan Batu" [level=3] [ref=f9e176]
+                - paragraph [ref=f9e177]: Menyediakan berbagai bentuk dan ukuran cobek batu asli Lengkong Wetan serta kerajinan batu nisan karya pengrajin lokal.
+                - generic [ref=f9e178]:
+                  - generic [ref=f9e179]:
+                    - generic [ref=f9e180]: Cobek Lengkong
+                    - text: Rp 35.000
+                  - generic [ref=f9e181]:
+                    - generic [ref=f9e182]: Kerajinan Nisan
+                    - text: Rp 800.000
+              - link "Pesan Produk Warga arrow_forward" [ref=f9e184] [cursor=pointer]:
+                - /url: "#form-kemitraan"
+                - generic [ref=f9e185]: Pesan Produk Warga
+                - generic [ref=f9e186]: arrow_forward
+          - generic [ref=f9e187]:
+            - generic [ref=f9e188]:
+              - img "Lapak Kuliner Warga Desa Lengkong Wetan" [ref=f9e189]
+              - generic [ref=f9e190]:
+                - generic [ref=f9e191]: restaurant
+                - text: Kuliner Warga
+              - generic [ref=f9e192]: 7+ Lapak Aktif
+            - generic [ref=f9e193]:
+              - generic [ref=f9e194]:
+                - generic [ref=f9e195]:
+                  - generic [ref=f9e196]: Lapak & Jasa Warga
+                  - generic [ref=f9e197]:
+                    - generic [ref=f9e198]: store
+                    - text: Buka
+                - heading "Kuliner & Olahan UMKM Desa" [level=3] [ref=f9e199]
+                - paragraph [ref=f9e200]: Seblak Senja, Saung Maem Mamah, Mie Ayam Bakso Gunung Jati, Telur Asin, Dimsum Ikan Patin, Chiroo, serta Lontong Dayeuh asli warga desa.
+                - generic [ref=f9e201]:
+                  - generic [ref=f9e202]:
+                    - generic [ref=f9e203]: Jajanan & Lontong
+                    - text: Rp 1.000 – 15rb
+                  - generic [ref=f9e204]:
+                    - generic [ref=f9e205]: Telur Asin
+                    - text: Rp 3.500 / Butir
+              - link "Hubungi Lapak Warga arrow_forward" [ref=f9e207] [cursor=pointer]:
+                - /url: "#form-kemitraan"
+                - generic [ref=f9e208]: Hubungi Lapak Warga
+                - generic [ref=f9e209]: arrow_forward
+      - generic [ref=f9e211]:
+        - generic [ref=f9e212]:
+          - generic [ref=f9e213]:
+            - generic [ref=f9e214]:
+              - generic [ref=f9e215]: layers
+              - text: Batas Administrasi & Wilayah Desa
+            - heading "Peta Batas Wilayah Desa Lengkong Wetan" [level=2] [ref=f9e216]
+            - paragraph [ref=f9e217]: Wilayah seluas 342 Hektar (3,42 km²) yang terhubung langsung dengan kawasan Kecamatan Serpong dan Serpong Utara, Kota Tangerang Selatan, Provinsi Banten.
+          - generic [ref=f9e218]: 4 Batas Wilayah
+        - generic [ref=f9e221]:
+          - generic [ref=f9e222]:
+            - iframe [ref=f9e224]
+            - generic [ref=f9e225]:
+              - generic [ref=f9e226]: "* Sumber: Google Maps — Lengkong Wetan, Kec. Serpong, Kota Tangerang Selatan, Banten"
+              - link "open_in_new Buka di Google Maps" [ref=f9e227] [cursor=pointer]:
+                - /url: https://www.google.com/maps/place/Lengkong+Wetan,+Kec.+Serpong,+Kota+Tangerang+Selatan,+Banten/@-6.2823922,106.6617018,15z/data=!4m6!3m5!1s0x2e69fb1f1530495d:0xcfe21af532458716!8m2!3d-6.2823282!4d106.6718702!16s%2Fg%2F122tcp2p?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D
+                - generic [ref=f9e228]: open_in_new
+                - text: Buka di Google Maps
+          - generic [ref=f9e229]:
+            - generic [ref=f9e230] [cursor=pointer]:
+              - generic [ref=f9e231]: north
+              - generic [ref=f9e233]:
+                - generic [ref=f9e234]:
+                  - heading "Sebelah Utara" [level=4] [ref=f9e235]
+                  - generic [ref=f9e236]: Serpong Utara
+                - paragraph [ref=f9e237]: Berbatasan langsung dengan Kelurahan Lengkong Karya, Kecamatan Serpong Utara, Kota Tangerang Selatan.
+            - generic [ref=f9e238] [cursor=pointer]:
+              - generic [ref=f9e239]: south
+              - generic [ref=f9e241]:
+                - generic [ref=f9e242]:
+                  - heading "Sebelah Selatan" [level=4] [ref=f9e243]
+                  - generic [ref=f9e244]: Kec. Serpong
+                - paragraph [ref=f9e245]: Berbatasan dengan Kelurahan Ciater dan Kelurahan Rawa Buntu, Kecamatan Serpong, Kota Tangerang Selatan.
+            - generic [ref=f9e246] [cursor=pointer]:
+              - generic [ref=f9e247]: east
+              - generic [ref=f9e249]:
+                - generic [ref=f9e250]:
+                  - heading "Sebelah Timur" [level=4] [ref=f9e251]
+                  - generic [ref=f9e252]: Serpong Utara
+                - paragraph [ref=f9e253]: Berbatasan dengan Kelurahan Jelupang, Kecamatan Serpong Utara, Kota Tangerang Selatan.
+            - generic [ref=f9e254] [cursor=pointer]:
+              - generic [ref=f9e255]: west
+              - generic [ref=f9e257]:
+                - generic [ref=f9e258]:
+                  - heading "Sebelah Barat" [level=4] [ref=f9e259]
+                  - generic [ref=f9e260]: Kec. Serpong
+                - paragraph [ref=f9e261]: Berbatasan dengan Kelurahan Lengkong Gudang Timur, Kecamatan Serpong, Kota Tangerang Selatan.
+      - generic [ref=f9e264]:
+        - generic [ref=f9e266]:
+          - generic [ref=f9e267]:
+            - generic [ref=f9e268]: handshake
+            - text: Lapak & Kemitraan Warga
+          - heading "Promosi Lapak & Jasa Warga Desa Lengkong Wetan." [level=2] [ref=f9e269]
+          - paragraph [ref=f9e270]: Wadah pendaftaran lapak UMKM warga serta kerja sama pemasaran produk lokal seperti Cobek Lengkong, kuliner rumahan, dan hasil pertanian Desa Lengkong Wetan.
+          - generic [ref=f9e271]:
+            - generic [ref=f9e272]:
+              - generic [ref=f9e273]: check
+              - generic [ref=f9e275]: Dukungan Penuh Pemerintah Desa Lengkong Wetan
+            - generic [ref=f9e276]:
+              - generic [ref=f9e277]: check
+              - generic [ref=f9e279]: Terbuka untuk Pembeli Tangerang Selatan & Jabodetabek
+            - generic [ref=f9e280]:
+              - generic [ref=f9e281]: check
+              - generic [ref=f9e283]: Penguatan Ekonomi Rakyat & Produk Lokal Desa
+        - generic [ref=f9e285]:
+          - heading "Daftarkan Lapak atau Ajukan Kemitraan" [level=3] [ref=f9e286]
+          - paragraph [ref=f9e287]: Isi formulir berikut untuk memesan produk warga atau mendaftarkan usaha Anda di Lapak Desa Lengkong Wetan.
+          - generic [ref=f9e288]:
+            - generic [ref=f9e289]:
+              - generic [ref=f9e290]:
+                - generic [ref=f9e291]: Nama Lengkap / Usaha
+                - 'textbox "Contoh: Lapak Blok Satu / Dede" [ref=f9e292]'
+              - generic [ref=f9e293]:
+                - generic [ref=f9e294]: Nomor WhatsApp Aktif
+                - textbox "0812-xxxx-xxxx" [ref=f9e295]
+            - generic [ref=f9e296]:
+              - generic [ref=f9e297]:
+                - generic [ref=f9e298]: Kategori Lapak / Potensi
+                - combobox [ref=f9e299]:
+                  - option "Pilih Kategori" [disabled] [selected]
+                  - option "Cobek Batu Asli & Kerajinan Lengkong Wetan"
+                  - option "Makanan & Kuliner Warga (Seblak, Lontong, Dimsum)"
+                  - option "Hasil Pertanian & Perkebunan Desa"
+                  - option "Peternakan & Telur Asin Warga"
+                  - option "Jasa Perbaikan, Edukasi & Rumah Tangga"
+              - generic [ref=f9e300]:
+                - generic [ref=f9e301]: Tujuan Pengajuan
+                - combobox [ref=f9e302]:
+                  - option "Pilih Tujuan" [disabled] [selected]
+                  - option "Pemesanan Produk Lapak Warga"
+                  - option "Pendaftaran Lapak / Jasa Warga Baru"
+                  - option "Kemitraan Pemasaran & Distribusi"
+            - generic [ref=f9e303]:
+              - generic [ref=f9e304]: Rincian Produk atau Kebutuhan
+              - textbox "Tuliskan detail produk, alamat blok, atau jumlah pesanan..." [ref=f9e305]
+            - generic [ref=f9e306]:
+              - generic [ref=f9e307]:
+                - generic [ref=f9e308]: lock
+                - text: Terhubung ke Admin Desa Lengkong Wetan
+              - button "Kirim Pengajuan send" [ref=f9e309] [cursor=pointer]:
+                - generic [ref=f9e310]: Kirim Pengajuan
+                - generic [ref=f9e311]: send
+  - contentinfo [ref=f9e313]:
+    - generic [ref=f9e314]:
+      - generic [ref=f9e315]:
+        - generic [ref=f9e316]:
+          - img "Logo Kota Tangerang Selatan — Lengkong Wetan" [ref=f9e317]
+          - generic [ref=f9e318]: Pemerintah Desa Lengkong Wetan
+        - paragraph [ref=f9e319]: Kecamatan Serpong, Kota Tangerang Selatan, Provinsi Banten. Mewujudkan masyarakat Lengkong Wetan yang religius, berbudaya, sejahtera, dan mandiri.
+        - generic [ref=f9e320]:
+          - generic [ref=f9e321] [cursor=pointer]: public
+          - generic [ref=f9e323] [cursor=pointer]: share
+          - generic [ref=f9e325] [cursor=pointer]: mail
+      - generic [ref=f9e327]:
+        - heading "Kontak Kantor Desa" [level=4] [ref=f9e328]
+        - generic [ref=f9e329]:
+          - generic [ref=f9e330]: location_on
+          - generic [ref=f9e331]: Jl. Kp. Ciater II No.007/02, Lengkong Wetan, Kec. Serpong, Kota Tangerang Selatan, Banten 15310
+        - generic [ref=f9e332]:
+          - generic [ref=f9e333]: schedule
+          - generic [ref=f9e334]: "Senin - Jumat: 08:00 - 15:00 WIB"
+      - generic [ref=f9e335]:
+        - heading "Pusat Pengaduan & Bantuan" [level=4] [ref=f9e336]
+        - paragraph [ref=f9e337]: Sampaikan aspirasi masyarakat, keluhan infrastruktur, dan pengajuan layanan administrasi warga langsung ke Balai Desa.
+        - generic [ref=f9e338]:
+          - generic [ref=f9e339]:
+            - generic [ref=f9e340]: support_agent
+            - generic [ref=f9e341]: Layanan Mobile Mandiri
+          - generic [ref=f9e342]: Layanan Online Cepat 24 Jam
+          - generic [ref=f9e343]: Terhubung ke Pemerintah Desa Lengkong Wetan
+      - generic [ref=f9e344]:
+        - heading "Peta Lokasi Kantor" [level=4] [ref=f9e345]
+        - iframe [ref=f9e347]
+        - link "Buka Profil & Struktur Pemerintahan arrow_forward" [ref=f9e348] [cursor=pointer]:
+          - /url: profil-struktur.html
+          - generic [ref=f9e349]: Buka Profil & Struktur Pemerintahan
+          - generic [ref=f9e350]: arrow_forward
+    - generic [ref=f9e352]:
+      - generic [ref=f9e353]: © 2026 Pemerintah Desa Lengkong Wetan. Hak Cipta Dilindungi Undang-Undang.
+      - generic [ref=f9e354]:
+        - link "Keterbukaan Informasi Publik" [ref=f9e355] [cursor=pointer]:
+          - /url: transparansi-dana.html
+        - link "Beranda Desa" [ref=f9e356] [cursor=pointer]:
+          - /url: index.html

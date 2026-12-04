@@ -1,0 +1,397 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Logo Desa Sukamaju Digital Sukamaju Desa Mandiri Digital" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+        - img "Logo Desa Sukamaju Digital" [ref=e5]
+        - generic [ref=e6]:
+          - generic [ref=e7]: Sukamaju
+          - generic [ref=e8]: Desa Mandiri Digital
+      - navigation "Navigasi Utama" [ref=e9]:
+        - link "Beranda" [ref=e10] [cursor=pointer]:
+          - /url: index.html
+        - link "Profil & Struktur" [ref=e11] [cursor=pointer]:
+          - /url: profil-struktur.html
+        - link "Keunggulan & Potensi" [ref=e12] [cursor=pointer]:
+          - /url: keunggulan-potensi.html
+        - link "Program & Inovasi" [ref=e13] [cursor=pointer]:
+          - /url: program-inovasi.html
+        - link "Transparansi Dana" [ref=e14] [cursor=pointer]:
+          - /url: transparansi-dana.html
+      - generic [ref=e15]:
+        - link "assignment Surat Online" [ref=e16] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e17]: assignment
+          - generic [ref=e18]: Surat Online
+        - img "Profile" [ref=e20]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Pemerintahan Cerdas & Akuntabel · Sukamaju Mandiri 2025
+            - heading "Mewujudkan Desa Mandiri, Berdaya Saing & Berkelanjutan." [level=1] [ref=e29]
+            - paragraph [ref=e30]: Pusat integrasi pelayanan publik tanpa antrean, keterbukaan anggaran dana desa real-time, serta akselerasi ekonomi berbasis agrowisata modern dan kearifan lokal.
+            - generic [ref=e31]:
+              - link "how_to_reg Akses Layanan Warga" [ref=e32] [cursor=pointer]:
+                - /url: "#layanan-cepat"
+                - generic [ref=e33]: how_to_reg
+                - generic [ref=e34]: Akses Layanan Warga
+              - link "nature_people Eksplorasi Desa" [ref=e35] [cursor=pointer]:
+                - /url: "#potensi-unggulan"
+                - generic [ref=e36]: nature_people
+                - generic [ref=e37]: Eksplorasi Desa
+          - generic [ref=e38]:
+            - generic [ref=e39]: workspace_premium
+            - generic [ref=e41]:
+              - generic [ref=e42]: Predikat IDM Nasional
+              - generic [ref=e43]:
+                - generic [ref=e44]: "0.89"
+                - generic [ref=e45]: · Desa Mandiri
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: search
+            - 'textbox "Cari layanan (misal: SKU, Surat Domisili, Bansos)..." [ref=e49]'
+            - button "Cari" [ref=e50] [cursor=pointer]
+          - generic [ref=e51]:
+            - link "e911_emergency Ambulans Desa 0812-9900-119 (24 Jam)" [ref=e52] [cursor=pointer]:
+              - /url: tel:119
+              - generic [ref=e53]: e911_emergency
+              - generic [ref=e54]:
+                - generic [ref=e55]: Ambulans Desa
+                - generic [ref=e56]: 0812-9900-119 (24 Jam)
+            - link "shield_person Bhabinkamtibmas Posko Keamanan" [ref=e57] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e58]: shield_person
+              - generic [ref=e59]:
+                - generic [ref=e60]: Bhabinkamtibmas
+                - generic [ref=e61]: Posko Keamanan
+            - link "fact_check Cek Status Bansos DTKS & BLT Desa" [ref=e62] [cursor=pointer]:
+              - /url: "#bansos"
+              - generic [ref=e63]: fact_check
+              - generic [ref=e64]:
+                - generic [ref=e65]: Cek Status Bansos
+                - generic [ref=e66]: DTKS & BLT Desa
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - generic [ref=e70]: Status Desa
+              - generic [ref=e71]: workspace_premium
+            - generic [ref=e72]:
+              - generic [ref=e73]: Mandiri
+              - paragraph [ref=e74]: Skor IDM 0.8942 (Nasional)
+          - generic [ref=e75]:
+            - generic [ref=e76]:
+              - generic [ref=e77]: Total Penduduk
+              - generic [ref=e78]: groups
+            - generic [ref=e79]:
+              - generic [ref=e80]: "4.850"
+              - paragraph [ref=e81]: 1.340 Kepala Keluarga aktif
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]: Luas Area Hijau
+              - generic [ref=e85]: landscape
+            - generic [ref=e86]:
+              - generic [ref=e87]: 820 Ha
+              - paragraph [ref=e88]: 68% Agro & Konservasi Alami
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e91]: Indeks Kepuasan
+              - generic [ref=e92]: sentiment_very_satisfied
+            - generic [ref=e93]:
+              - generic [ref=e94]: 98.4%
+              - paragraph [ref=e95]: Survei IKM 2.450 responden
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - img "H. Suryadi, S.AP - Kepala Desa Sukamaju" [ref=e100]
+            - generic [ref=e101]:
+              - generic [ref=e102]:
+                - paragraph [ref=e103]: H. Suryadi, S.AP
+                - paragraph [ref=e104]: Kepala Desa Periode 2021-2027
+              - generic [ref=e105]: verified
+          - generic [ref=e106]: "Kantor Buka: Siap Melayani Warga"
+        - generic [ref=e109]:
+          - generic [ref=e110]:
+            - generic [ref=e111]: format_quote
+            - generic [ref=e112]: Sambutan Resmi Pemimpin Warga
+          - heading "\"Kekuatan Desa Sukamaju Ada Pada Transparansi Nurani dan Semangat Swadaya Warganya.\"" [level=2] [ref=e113]
+          - paragraph [ref=e114]: Assalamu’alaikum Warahmatullahi Wabarakatuh. Selamat datang di gerbang digital resmi Desa Sukamaju Mandiri. Platform ini kami dedikasikan agar setiap rupiah dana desa dapat diawasi bersama, setiap surat pengantar tuntas tanpa hambatan birokrasi, dan setiap potensi hasil bumi petani kita terhubung langsung dengan pasar global.
+          - paragraph [ref=e115]: Melalui sinergi teknologi modern dan kehangatan gotong royong, kita buktikan bahwa desa bukan lagi pinggiran, melainkan sentra kemajuan bangsa yang berdikari dan bermartabat.
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Tanda Tangan Digital Terverifikasi
+              - generic [ref=e119]:
+                - generic [ref=e120]: draw
+                - generic [ref=e121]: Suryadi M.
+                - generic [ref=e122]: BSrE BSSN Certified
+            - generic [ref=e123]:
+              - link "menu_book Kenali Visi Misi Desa" [ref=e124] [cursor=pointer]:
+                - /url: profil-struktur.html
+                - generic [ref=e125]: menu_book
+                - generic [ref=e126]: Kenali Visi Misi Desa
+              - button "calendar_month Jadwal Audiensi Kades" [ref=e127] [cursor=pointer]:
+                - generic [ref=e128]: calendar_month
+                - generic [ref=e129]: Jadwal Audiensi Kades
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e133]: Kekayaan & Komoditas Unggulan
+            - heading "Tiga Soko Guru Kemandirian Ekonomi Desa" [level=2] [ref=e134]
+            - paragraph [ref=e135]: Penyelarasan ekosistem pertanian cerdas, industri kreatif masyarakat bernilai ekspor, dan pariwisata ekologis yang berkelanjutan.
+          - link "Lihat Direktori BUMDes Selengkapnya arrow_forward" [ref=e136] [cursor=pointer]:
+            - /url: keunggulan-potensi.html
+            - generic [ref=e137]: Lihat Direktori BUMDes Selengkapnya
+            - generic [ref=e138]: arrow_forward
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - generic [ref=e144]:
+                - generic [ref=e145]: sensors
+                - generic [ref=e146]: Smart Farming IoT
+              - generic [ref=e147]:
+                - generic [ref=e148]: Kopi Robusta & Hortikultura
+                - generic [ref=e149]: •
+                - generic [ref=e150]: Sertifikasi Organik
+              - heading "Agrowisata & Perkebunan Organik Pintar" [level=3] [ref=e151]
+              - paragraph [ref=e152]: Pemanfaatan sensor kelembapan tanah terintegrasi, drone penyiram pupuk hayati, dan sentra pengolahan kopi arabika/robusta berstandar specialty fair trade.
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - generic [ref=e155]: Produksi Tahunan
+                - generic [ref=e156]: 142 Ton / Thn
+              - button "Jelajahi Potensi chevron_right" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]: Jelajahi Potensi
+                - generic [ref=e159]: chevron_right
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - generic [ref=e164]:
+                - generic [ref=e165]: storefront
+                - generic [ref=e166]: Ekspor BUMDes Mandiri
+              - generic [ref=e167]:
+                - generic [ref=e168]: Anyaman Bambu Kreatif
+                - generic [ref=e169]: •
+                - generic [ref=e170]: 42 Pengrajin Aktif
+              - heading "Sentra UMKM & Kerajinan Bambu Lestari" [level=3] [ref=e171]
+              - paragraph [ref=e172]: Produk perabot ramah lingkungan, sedotan bambu higienis, dan dekorasi interior yang dipasarkan melalui etalase digital BUMDes hingga tembus pasar Eropa dan Jepang.
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - generic [ref=e175]: Omset BUMDes 2024
+                - generic [ref=e176]: Rp 1.4 Miliar
+              - button "Katalog Produk chevron_right" [ref=e177] [cursor=pointer]:
+                - generic [ref=e178]: Katalog Produk
+                - generic [ref=e179]: chevron_right
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e184]:
+                - generic [ref=e185]: tour
+                - generic [ref=e186]: Wisata Berbasis Konservasi
+              - generic [ref=e187]:
+                - generic [ref=e188]: Curug Hijau & Edu-Stay
+                - generic [ref=e189]: •
+                - generic [ref=e190]: 28 Homestay Warga
+              - heading "Eco-Tourism Desa Wisata Curug Hijau" [level=3] [ref=e191]
+              - paragraph [ref=e192]: Daya tarik air terjun alami bertingkat tujuh, jalur trekking river-tubing ramah keluarga, serta program live-in di rumah warga untuk edukasi budaya Sunda autentik.
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - generic [ref=e195]: Kunjungan Wisatawan
+                - generic [ref=e196]: 3.200 / Bulan
+              - button "Pesan Homestay chevron_right" [ref=e197] [cursor=pointer]:
+                - generic [ref=e198]: Pesan Homestay
+                - generic [ref=e199]: chevron_right
+      - generic [ref=e201]:
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - text: Akuntabilitas Kinerja 2025
+            - heading "Program Prioritas Sukamaju Emas 2025" [level=2] [ref=e204]
+          - generic [ref=e205]:
+            - generic [ref=e206]: trending_up
+            - generic [ref=e207]:
+              - generic [ref=e208]: Rata-rata Capaian Program
+              - generic [ref=e209]: 87.5% Terwujud
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - generic [ref=e214]: wifi
+                - generic [ref=e215]: "Fase III: Distribusi"
+              - heading "Sukamaju Pintar Digital" [level=4] [ref=e216]
+              - paragraph [ref=e217]: Pemasangan 18 titik Wi-Fi publik berkecepatan tinggi gratis di setiap pos kamling dan balai dusun, dilengkapi pelatihan internet sehat anak muda.
+            - generic [ref=e218]:
+              - generic [ref=e219]:
+                - generic [ref=e220]: Realisasi Lapangan
+                - generic [ref=e221]: 92%
+              - generic [ref=e224]:
+                - generic [ref=e225]: "Alokasi: Rp 165 Juta"
+                - generic [ref=e226]: 16 dari 18 Titik Aktif
+          - generic [ref=e227]:
+            - generic [ref=e228]:
+              - generic [ref=e229]:
+                - generic [ref=e230]: agriculture
+                - generic [ref=e231]: Sedang Berjalan
+              - heading "Lumbung Pangan Lestari" [level=4] [ref=e232]
+              - paragraph [ref=e233]: Rehabilitasi saluran irigasi tersier sepanjang 3,8 km, pembagian 50 ton kompos organik mandiri, dan integrasi sumur bor tenaga surya.
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - generic [ref=e236]: Realisasi Fisik
+                - generic [ref=e237]: 85%
+              - generic [ref=e240]:
+                - generic [ref=e241]: "Alokasi: Rp 320 Juta"
+                - generic [ref=e242]: 3,2 km Kanal Selesai
+          - generic [ref=e243]:
+            - generic [ref=e244]:
+              - generic [ref=e245]:
+                - generic [ref=e246]: favorite
+                - generic [ref=e247]: Target Bebas Stunting
+              - heading "Balai Sehat Terpadu & Posyandu Plus" [level=4] [ref=e248]
+              - paragraph [ref=e249]: Layanan posbindu lansia jemput bola, penyaluran PMT (Pemberian Makanan Tambahan) telur & susu bagi 210 balita, serta ambulans desa siaga 24 jam.
+            - generic [ref=e250]:
+              - generic [ref=e251]:
+                - generic [ref=e252]: Realisasi Penerima Manfaat
+                - generic [ref=e253]: 96%
+              - generic [ref=e256]:
+                - generic [ref=e257]: "Alokasi: Rp 195 Juta"
+                - generic [ref=e258]: 0 Kasus Baru Stunting
+      - generic [ref=e259]:
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - generic [ref=e264]:
+                  - generic [ref=e265]: account_balance_wallet
+                  - generic [ref=e266]: Keterbukaan APBDes TA 2025
+                - heading "Alokasi & Realisasi Anggaran Desa" [level=3] [ref=e267]
+                - paragraph [ref=e268]: Berdasarkan Peraturan Desa Sukamaju No. 04 Tahun 2024 tentang Anggaran Pendapatan dan Belanja Desa.
+              - generic [ref=e269]: "Audit BPK: WTP"
+            - generic [ref=e270]:
+              - generic [ref=e271]:
+                - generic [ref=e272]: Total Anggaran (Pendapatan)
+                - generic [ref=e273]: Rp 2.148.500.000
+              - generic [ref=e274]:
+                - generic [ref=e275]: Realisasi Penyerapan
+                - generic [ref=e276]: Rp 1.916.462.000
+              - generic [ref=e277]:
+                - generic [ref=e278]: Persentase Capaian
+                - generic [ref=e279]: 89.2% (Q4)
+            - generic [ref=e280]:
+              - generic [ref=e282]:
+                - generic [ref=e283]: 1. Bidang Pembangunan Infrastruktur & Agrowisata
+                - generic [ref=e284]: Rp 880 Juta (92%)
+              - generic [ref=e288]:
+                - generic [ref=e289]: 2. Bidang Pembinaan & Pemberdayaan Masyarakat (UMKM)
+                - generic [ref=e290]: Rp 520 Juta (88%)
+              - generic [ref=e294]:
+                - generic [ref=e295]: 3. Bidang Penyelenggaraan Pemerintahan & Digitalisasi
+                - generic [ref=e296]: Rp 448 Juta (94%)
+              - generic [ref=e300]:
+                - generic [ref=e301]: 4. Bidang Penanggulangan Bencana & Bantuan Mendesak
+                - generic [ref=e302]: Rp 300 Juta (76%)
+            - generic [ref=e305]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: update
+                - text: "Diperbarui: 15 Menit Lalu melalui Sistem Siskeudes"
+              - link "Unduh Laporan PDF Lengkap download" [ref=e308] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e309]: Unduh Laporan PDF Lengkap
+                - generic [ref=e310]: download
+          - generic [ref=e311]:
+            - generic [ref=e312]:
+              - generic [ref=e313]: store
+              - generic [ref=e315]:
+                - heading "Surat Usaha (SKU)" [level=5] [ref=e316]
+                - paragraph [ref=e317]: Syarat pengajuan KUR Bank & izin legal usaha.
+              - button "Ajukan (5 Menit)" [ref=e318] [cursor=pointer]
+            - generic [ref=e319]:
+              - generic [ref=e320]: home_pin
+              - generic [ref=e322]:
+                - heading "Surat Domisili" [level=5] [ref=e323]
+                - paragraph [ref=e324]: Keterangan tempat tinggal warga & pendatang.
+              - button "Ajukan (Cepat)" [ref=e325] [cursor=pointer]
+            - generic [ref=e326]:
+              - generic [ref=e327]: diversity_1
+              - generic [ref=e329]:
+                - heading "Pengantar Nikah (N1)" [level=5] [ref=e330]
+                - paragraph [ref=e331]: Syarat administrasi pencatatan KUA / Disdukcapil.
+              - button "Ajukan Online" [ref=e332] [cursor=pointer]
+        - generic [ref=e334]:
+          - generic [ref=e335]:
+            - generic [ref=e336]:
+              - generic [ref=e337]: forum
+              - generic [ref=e338]: Kanal Suara Warga
+            - heading "Sampaikan Aspirasi & Keluhan Langsung" [level=3] [ref=e339]
+            - paragraph [ref=e340]: Pesan Anda terkirim langsung ke dashboard Kepala Desa dan Tim Respon Cepat Sukamaju. Privasi pelapor terjamin aman.
+          - generic [ref=e341]:
+            - generic [ref=e342]:
+              - generic [ref=e343]: Nama Lengkap Sesuai KTP
+              - 'textbox "Contoh: Budi Santoso" [ref=e344]'
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - generic [ref=e347]: NIK (16 Digit)
+                - textbox "3207xxxxxxxxxxxx" [ref=e348]
+              - generic [ref=e349]:
+                - generic [ref=e350]: Nomor WhatsApp
+                - textbox "08xxxxxxxxxx" [ref=e351]
+            - generic [ref=e352]:
+              - generic [ref=e353]: Kategori Laporan / Usulan
+              - combobox [ref=e354]:
+                - option "Infrastruktur Jalan / Irigasi Rusak" [selected]
+                - option "Pelayanan Aparatur Desa"
+                - option "Bantuan Sosial & Penerimaan BLT"
+                - option "Ide Inovasi Agrowisata / UMKM"
+                - option "Keamanan & Ketertiban Lingkungan"
+            - generic [ref=e355]:
+              - generic [ref=e356]: Uraian Aspirasi atau Lokasi Masalah
+              - textbox "Jelaskan secara ringkas titik lokasi atau saran pembaruan..." [ref=e357]
+            - button "send Kirim Aspirasi Sekarang" [ref=e358] [cursor=pointer]:
+              - generic [ref=e359]: send
+              - generic [ref=e360]: Kirim Aspirasi Sekarang
+          - generic [ref=e361]:
+            - generic [ref=e362]: lock
+            - generic [ref=e363]: Data terenkripsi dan diproses sesuai UU Perlindungan Data Pribadi
+  - contentinfo [ref=e365]:
+    - generic [ref=e366]:
+      - generic [ref=e367]:
+        - generic [ref=e368]:
+          - img "Logo Desa Sukamaju Digital" [ref=e369]
+          - generic [ref=e370]: Pemerintah Desa Sukamaju
+        - paragraph [ref=e371]: Kecamatan Sukamaju, Kabupaten Mandiri Makmur. Mewujudkan tata kelola desa partisipatif, transparan, dan berbasis teknologi untuk kemakmuran bersama.
+        - generic [ref=e372]:
+          - generic [ref=e373] [cursor=pointer]: public
+          - generic [ref=e375] [cursor=pointer]: share
+          - generic [ref=e377] [cursor=pointer]: mail
+      - generic [ref=e379]:
+        - heading "Kontak Kantor Desa" [level=4] [ref=e380]
+        - generic [ref=e381]:
+          - generic [ref=e382]: location_on
+          - generic [ref=e383]: Jl. Raya Agrotek No. 01, Kompleks Perkantoran Balai Desa Sukamaju 45211
+        - generic [ref=e384]:
+          - generic [ref=e385]: call
+          - generic [ref=e386]: (0265) 7891-234 / 0812-3456-7890
+        - generic [ref=e387]:
+          - generic [ref=e388]: schedule
+          - generic [ref=e389]: "Senin - Jumat: 08:00 - 15:30 WIB"
+      - generic [ref=e390]:
+        - heading "Pusat Pengaduan & Bantuan" [level=4] [ref=e391]
+        - paragraph [ref=e392]: Sampaikan aspirasi, keluhan infrastruktur, dan aduan pelayanan publik langsung ke tim respon cepat.
+        - generic [ref=e393]:
+          - generic [ref=e394]:
+            - generic [ref=e395]: support_agent
+            - generic [ref=e396]: Hotline Siaga 24 Jam
+          - generic [ref=e397]: 1500-DESA / 0811-9988-77
+          - generic [ref=e398]: Terhubung langsung ke Command Center Desa
+      - generic [ref=e399]:
+        - heading "Peta Lokasi Kantor" [level=4] [ref=e400]
+        - generic [ref=e401]:
+          - generic [ref=e402]: map
+          - generic [ref=e403]: Geoportal Wilayah Desa Sukamaju
+          - generic [ref=e404]: "Titik Koordinat: -7.1245, 108.2389"
+        - link "Buka Navigasi Digital Balai Desa arrow_forward" [ref=e405] [cursor=pointer]:
+          - /url: profil-struktur.html
+          - generic [ref=e406]: Buka Navigasi Digital Balai Desa
+          - generic [ref=e407]: arrow_forward
+    - generic [ref=e409]:
+      - generic [ref=e410]: © 2025 Pemerintah Desa Sukamaju. Hak Cipta Dilindungi Undang-Undang.
+      - generic [ref=e411]:
+        - link "Keterbukaan Informasi Publik" [ref=e412] [cursor=pointer]:
+          - /url: transparansi-dana.html
+        - link "Kebijakan Privasi" [ref=e413] [cursor=pointer]:
+          - /url: index.html
